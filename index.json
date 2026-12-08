@@ -1,0 +1,19 @@
+{
+  "authors": [],
+  "libraries": [],
+  "scripts": [
+    {
+      "id": 730421,
+      "name": "Dragons Heaven",
+      "fileName": "DragonsHeaven",
+      "imageURL": "https://dragonsheaven.com/images/icon-512.png",
+      "lang": "en",
+      "ver": "1.0.0",
+      "libVer": "1.0.0",
+      "md5": "f98ce6c5efbf72e8ee0fa425f03232c8fa6fe97c814b9fd796e5ad1307a4ba16",
+      "type": "LuaScript"
+    }
+  ],
+  "styles": [],
+  "js": []
+}
