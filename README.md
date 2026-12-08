@@ -4,7 +4,7 @@ An unofficial extension repository for [Shosetsu](https://shosetsu.app), the And
 
 | Extension | Site | Language | Version |
 |---|---|---|---|
-| Dragons Heaven | <https://dragonsheaven.com> | English | 1.0.0 |
+| Dragons Heaven | <https://dragonsheaven.com> | English | 1.0.1 |
 
 ## Install
 

@@ -8,9 +8,9 @@
       "fileName": "DragonsHeaven",
       "imageURL": "https://dragonsheaven.com/images/icon-512.png",
       "lang": "en",
-      "ver": "1.0.0",
+      "ver": "1.0.1",
       "libVer": "1.0.0",
-      "md5": "f98ce6c5efbf72e8ee0fa425f03232c8fa6fe97c814b9fd796e5ad1307a4ba16",
+      "md5": "f9e2113ec25fce4ce6a81f09be59a6b9390ab4cc7cd4e7d322532754f099d318",
       "type": "LuaScript"
     }
   ],

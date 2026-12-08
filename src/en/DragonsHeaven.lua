@@ -1,4 +1,4 @@
--- {"id":730421,"ver":"1.0.0","libVer":"1.0.0","author":"aburaihan-dev"}
+-- {"id":730421,"ver":"1.0.1","libVer":"1.0.0","author":"aburaihan-dev"}
 
 local baseURL = "https://dragonsheaven.com"
 
@@ -87,10 +87,14 @@ local function getPassage(chapterURL)
 end
 
 local function search(data)
+	-- Results are a single page. The app may still ask for page 2, 3, ...
+	-- and would append the same novels again.
+	if (data[PAGE] or 1) > 1 then
+		return {}
+	end
 	local query = data[QUERY]:gsub("[^%w]", function(c)
 		return string.format("%%%02X", string.byte(c))
 	end)
-	-- The site returns search results on a single page.
 	return novelCards(expandURL("/catalog?q=" .. query))
 end
 
